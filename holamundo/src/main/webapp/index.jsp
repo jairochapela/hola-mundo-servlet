@@ -13,10 +13,10 @@
 
     <label for="color">Seleccione su color favorito:</label><br>
     <select name="color" id="color">
-        <option value="rojo">Rojo</option>
-        <option value="verde">Verde</option>
-        <option value="azul">Azul</option>
-        <option value="amarillo">Amarillo</option>
+        <option value="red">Rojo</option>
+        <option value="green">Verde</option>
+        <option value="blue">Azul</option>
+        <option value="yellow">Amarillo</option>
     </select>
     <br><br>
     <input type="submit" value="Enviar">

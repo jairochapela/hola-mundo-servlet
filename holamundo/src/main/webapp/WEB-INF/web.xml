@@ -6,12 +6,12 @@
   <display-name>Archetype Created Web Application</display-name>
 
   <servlet>
-    <servlet-name>HolaServlet</servlet-name>
-    <servlet-class>cursojava.HolaServlet</servlet-class>
+    <servlet-name>HolaHtmlServlet</servlet-name>
+    <servlet-class>cursojava.HolaHtmlServlet</servlet-class>
   </servlet>
 
   <servlet-mapping>
-    <servlet-name>HolaServlet</servlet-name>
+    <servlet-name>HolaHtmlServlet</servlet-name>
     <url-pattern>/holamundo</url-pattern>
   </servlet-mapping>
 
